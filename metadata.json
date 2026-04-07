@@ -1,0 +1,5 @@
+{
+  "name": "LyricSync AI",
+  "description": "Auto-magically sync lyrics to your music videos using Gemini AI. Upload a video, paste lyrics, and get perfectly timed subtitles.",
+  "requestFramePermissions": []
+}
